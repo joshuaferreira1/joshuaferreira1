@@ -1,8 +1,8 @@
 ## Hi, I'm Joshua
-╔════════════════════╗
-║   Welcome to My    ║
-║     GitHub!        ║
-╚════════════════════╝
+╔════════════════════╗\n
+║   Welcome to My    ║\n
+║     GitHub!        ║\n
+╚════════════════════╝\n
 
 <!--
 **Hipno747/Hipno747** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
