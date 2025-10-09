@@ -1,5 +1,5 @@
-## Hi there 👋
-I'm Joshua
+## ⌜Hi, I'm Joshua⌟
+
 <!--
 **Hipno747/Hipno747** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
